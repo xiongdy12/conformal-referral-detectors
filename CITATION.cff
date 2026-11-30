@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Confidence Is Not a Guarantee: Conformal Referral Thresholds for Lightweight Object Detectors in Smartphone Dental Screening"
+authors:
+  - family-names: Prasetyo
+    given-names: Tegar Arifin
+    orcid: "https://orcid.org/0000-0001-8058-7961"
+  - family-names: Pangaribuan
+    given-names: Jody Edriano
+  - family-names: Azizah
+    given-names: Annisa Nur
+  - family-names: Hutagalung
+    given-names: Febiola Alya
+  - family-names: Sidabutar
+    given-names: Agnes Elyestra
+  - family-names: Chandra
+    given-names: Rudy
+    orcid: "https://orcid.org/0000-0002-2267-6365"
+  - family-names: Alifah
+    given-names: Amalia Nur
+    orcid: "https://orcid.org/0009-0007-4356-7532"
+  - family-names: Pratama
+    given-names: Yohanssen
+    orcid: "https://orcid.org/0000-0001-6073-9016"
+license: MIT
+type: software

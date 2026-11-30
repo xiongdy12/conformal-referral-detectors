@@ -1,0 +1,13 @@
+matplotlib==3.11.2
+numpy==2.5.4
+onnx==1.23.2
+onnxruntime==1.32.0
+opencv-python==5.0.0.93
+opencv-python-headless==5.0.0.93
+optuna==5.1.0
+pandas==3.1.1
+PyYAML==6.0.3
+scipy==1.18.1
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+ultralytics==8.3.230

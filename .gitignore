@@ -1,0 +1,14 @@
+runs/
+results/
+results_ext/
+results_alphadent/
+val_test/
+logs/
+tune/*/trials*
+__pycache__/
+*.pt
+*.onnx
+*.npz
+*.tgz
+*.zip
+.DS_Store
