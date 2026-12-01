@@ -32,7 +32,7 @@ pip install -r requirements.txt   # Ultralytics 8.3.230, PyTorch with CUDA
 
 ## Data
 
-* **Source dataset (with our ICDAS re-annotation and patient-level split):** Zenodo, see `DATA.md`. Unpack it to `~/icdas_patient_split` (it contains `data.yaml`, `patients.csv`, `images/`, `labels/`).
+* **Source dataset:** the photographs are public (Ahmed et al., Scientific Data 12:1297, 2025, CC BY 4.0). Our ICDAS re-annotation, patient mapping and split files (described in `DATA.md`) are available from the corresponding author (tegar.prasetyo@del.ac.id) on reasonable request. Place them in `~/icdas_patient_split` (`data.yaml`, `patients.csv`, `images/`, `labels/`).
 * **DentalAI** (CC BY 4.0): Roboflow Universe, `pawan-valluri-detdk/dentalai-cpr8a`, exported in COCO-segmentation format.
 * **AlphaDent** (CC BY 4.0): Zenodo, doi:10.5281/zenodo.16582489.
 
