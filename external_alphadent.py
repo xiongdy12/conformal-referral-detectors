@@ -95,7 +95,7 @@ def infer(a):
                 if y.shape[1] != 4 + nc and y.shape[-1] == 4 + nc:  # RT-DETR
                     y = torch.cat([y[..., :4] * a.imgsz, y[..., 4:]], -1).permute(0, 2, 1)
                 y = torch.cat([y, y[:, 4:4 + nc]], 1)
-                out = non_max_suppression(y, conf_thres=0.001, iou_thres=0.45, agnostic=True, max_det=300, nc=nc)
+                out = non_max_suppression(y, conf_thres=0.001, iou_thres=0.45, agnostic=True, max_det=300, nc=nc, max_time_img=10.0)
             for det in out:
                 det = det.cpu().numpy()
                 P = det[:, 6:6 + nc] if len(det) else np.zeros((0, nc))

@@ -135,7 +135,7 @@ def run_inference(a) -> dict:
                 y = torch.cat([y[..., :4] * a.imgsz, y[..., 4:]], -1).permute(0, 2, 1)
             y = torch.cat([y, y[:, 4 : 4 + nc]], 1)  # duplicate class probs as "mask" channels to keep them
             out = non_max_suppression(y, conf_thres=a.min_conf, iou_thres=a.nms_iou, agnostic=True,
-                                      max_det=a.max_det, nc=nc)
+                                      max_det=a.max_det, nc=nc, max_time_img=10.0)
         for j, (f, im, det) in enumerate(zip(chunk, ims, out)):
             ii = len(rec["img_name"])
             h, w = im.shape[:2]
